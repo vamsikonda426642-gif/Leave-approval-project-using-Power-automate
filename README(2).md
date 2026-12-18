@@ -132,21 +132,6 @@ These are recommended tests, not recorded execution results.
 
 These enhancements are not implemented in the supplied flow.
 
-## Repository contents
-
-The supplied Power Automate ZIP export includes:
-
-```text
-AutomatedLeaveRequestApprovalWorkflowwithPowerAutomate_20251106223858.zip
-├── manifest.json
-└── Microsoft.Flow/
-    └── flows/
-        ├── manifest.json
-        └── <flow-id>/
-            ├── definition.json
-            ├── apisMap.json
-            └── connectionsMap.json
-```
 
 **Important before publishing:** The original export contains environment-specific identifiers, a personal SharePoint URL, and an approver email address. Remove or replace identifying information before uploading the package to a public GitHub repository. Never publish real employee leave information, authentication credentials, or confidential organizational details.
 
